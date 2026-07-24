@@ -1,0 +1,87 @@
+/* Center the login container on the page */
+.login {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background:transparent; /* White background for the form */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    text-align: center;
+}
+
+/* Form heading */
+.login h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #fcfafa;
+}
+
+/* Form group styles */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left; /* Align labels and inputs to the left */
+}
+
+/* Labels */
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #fdfbfb; /* Subtle color for labels */
+}
+
+/* Input fields */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc; /* Light border for inputs */
+    border-radius: 5px; /* Rounded corners */
+    box-sizing: border-box; /* Prevent padding from affecting width */
+    font-size: 14px;
+}
+
+/* Change input focus styles */
+input:focus {
+    border-color: #007BFF; /* Blue border for focus */
+    outline: none; /* Remove the default outline */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5); /* Glow effect on focus */
+}
+
+/* Error message */
+.error {
+    color: #ff4d4d; /* Red color for errors */
+    font-size: 13px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+/* Submit button */
+button.btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #00060c; /* Blue background for buttons */
+    color: #ffffff; /* White text for contrast */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover effect for button */
+button.btn:hover {
+    background-color: #3e3f41; /* Darker blue on hover */
+}
+
+/* Responsive design for small screens */
+@media (max-width: 480px) {
+    .login {
+        padding: 15px;
+    }
+
+    button.btn {
+        font-size: 14px;
+        padding: 8px;
+    }
+}

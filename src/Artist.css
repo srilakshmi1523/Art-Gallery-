@@ -1,0 +1,39 @@
+.artist{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: 50px;
+    padding: 50px;
+    margin-bottom: 50%;
+    
+}
+h2,h3,h4{
+    color: #fafcfa;
+}
+.logo{
+    max-width:50%;
+    height: 30%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.text{
+    font-family: Arial, sans-serif;
+    font-size: 20x;
+    color:#001000;
+    line-height: 1.0;
+    text-align: justify;
+   
+
+}
+
+@media (max-width: 768px) {
+    .artist{
+        margin: 9px;
+       padding:5px;
+    }
+    .logo {
+        max-width: 500px;
+        height: 200px;
+        border-radius: 9px; /* Ensure the value is zero for no rounded corners */
+    }
+}

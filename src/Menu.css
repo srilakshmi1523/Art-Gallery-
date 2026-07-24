@@ -1,0 +1,33 @@
+.navbar{
+    height:9vh;
+    background-color:transparent;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.nav-links{
+    color:rgb(4, 0, 18);
+    text-decoration: none;
+    font-size: 11px;
+    transition: color 0.3s;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.nav-links:hover{
+    color:red;
+}
+@media (max-width: 768px) {
+    .navbar ul {
+        display: flex;
+        gap: 14px; /* Adjusts the space between list items */
+        margin: 0; /* Removes unnecessary outer spacing */
+        padding: 0; /* Removes unnecessary inner spacing */
+        list-style: none; /* Removes bullets if using a list for navigation */
+    }
+    
+}

@@ -1,0 +1,51 @@
+.home{
+    font-family:Arial, sans-serif;
+    text-align: center;
+    padding:0px;
+    margin: 0;
+    width:100%;
+    vertical-align: center;
+}
+h1{
+    background-color:transparent;
+    color: rgb(246, 239, 239);
+    font-size: medium;
+}
+.home-header h1{
+    
+    color:rgb(246, 238, 238);
+    padding:20px;
+    font-size: 2.5rem;
+}
+.home-content{
+    margin:50px;
+}
+.home-content h2{
+    color:#090909;
+}
+.home-content p{
+    color:#0e0e0e;
+    font-size: 1.5rem;
+}
+.start-button {
+    background-color:black;
+    color: white;
+    padding: 10px ;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    border-radius: 5px;
+    display: flex;
+    width:100px;
+    align-items:center; /* Align text and icon in a row */
+}
+
+.start-button:hover {
+    background-color: #3a3b3a; /* Darker green on hover */
+}
+
+.start-button svg {
+    margin-left: 10px; /* Space between text and arrow icon */
+}
+

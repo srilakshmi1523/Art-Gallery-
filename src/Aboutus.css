@@ -1,0 +1,37 @@
+.about{
+    display: block;
+    align-items: center;
+    justify-content: center;
+    padding:5%;
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 8px rgba(247, 246, 246, 0.5);
+    border-radius: 10px;
+    height: 90%;
+    margin-top: 0;
+    
+}
+.about-content{
+    max-width: 50%;
+    margin-right: 20px;
+}
+.about-header h1{
+    font-size: 15px;
+    color:#faf5f5;
+    text-align: center;
+}
+.about-header p{
+    font-size: 1.2rem;
+    text-align:center;
+    color:#f8f4f4;
+}
+.about-logo{
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+@media (max-width: 768px) {
+    .about{
+        box-shadow: none;
+    }    
+}
